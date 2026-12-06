@@ -31,7 +31,7 @@ namespace BookerEngineUnitTests
         [Fact]
         public void NullWhoTest()
         {
-            Assert.Equal(BookerEngine.ErrorId, _bookerEngine.BookEvent(null, DateTime.UtcNow.AddHours(2)));
+            Assert.Equal(BookerEngine.ErrorId, _bookerEngine.BookEvent(null!, DateTime.UtcNow.AddHours(2)));
         }
 
         [Theory]

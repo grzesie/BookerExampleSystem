@@ -17,8 +17,7 @@
 
         public GlobalFixture()
         {
-            Container = new PostgreSqlBuilder()
-                .WithImage("postgres:16")
+            Container = new PostgreSqlBuilder("postgres:16")
                 .WithDatabase("bookerdb")
                 .WithUsername("test")
                 .WithPassword("test")

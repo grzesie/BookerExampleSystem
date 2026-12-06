@@ -16,7 +16,7 @@ public class EngineCreationUnitTests
     public void DatabaseNullTest()
     {
         _output.WriteLine("Creating engine with null DB");
-        Assert.Throws<ArgumentNullException>(() => new BookerEngine(null));
+        Assert.Throws<ArgumentNullException>(() => new BookerEngine(null!));
     }
 
     [Fact]
